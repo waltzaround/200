@@ -72,6 +72,7 @@ function App() {
       />
       
       <div className="flex flex-1 overflow-hidden">
+        
         <RequestList 
           requests={requests} 
           selectedRequestId={selectedRequest?.id} 

@@ -14,10 +14,10 @@ const RequestList: FC<RequestListProps> = ({ requests, selectedRequestId, onSele
   };
 
   return (
-    <div className="w-1/3 overflow-y-auto border-r border-gray-700">
+    <div className="w-1/3 overflow-y-auto border-r border-gray-700 min-h-screen"> 
       {requests.length === 0 ? (
         <div className="p-4 text-gray-500 italic">
-          No requests captured yet
+          No requests captured yet aa
         </div>
       ) : (
         <ul>

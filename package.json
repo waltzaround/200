@@ -5,15 +5,24 @@
   "type": "module",
   "scripts": {
     "dev": "bun run src/index.ts",
+
     "200": "bunx --bun vite build && bun run src/index.ts",
     "build": "bunx --bun vite build",
     "serve": "bun run dist/index.js"
   },
   "dependencies": {
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "lucide-react": "^0.511.0",
     "react": "^18.2.0",
-    "react-dom": "^18.2.0"
+    "react-dom": "^18.2.0",
+    "react-resizable-panels": "^3.0.2",
+    "tailwind-merge": "^3.3.0",
+    "tailwindcss-animate": "^1.0.7"
   },
   "devDependencies": {
+    "@shadcn/ui": "^0.0.4",
+    "@types/node": "^22.15.23",
     "@types/react": "^18.2.20",
     "@types/react-dom": "^18.2.7",
     "@vitejs/plugin-react": "^4.0.4",
